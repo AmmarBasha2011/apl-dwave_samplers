@@ -1,0 +1,20 @@
+{
+  "name": "dwave_samplers",
+  "package": "dwave-samplers",
+  "version": "1.0.0",
+  "title": "مكتبة dwave_samplers — مكتبة dwave للغة APL للغة APL",
+  "description": "مكتبة dwave للغة APL. كلمات عربية للغة APL تلف حزمة dwave.",
+  "entry": "dwave_samplers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dwave-samplers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dwave_samplers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dwave_samplers"
+}
