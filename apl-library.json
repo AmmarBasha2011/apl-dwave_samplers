@@ -2,7 +2,7 @@
   "name": "dwave_samplers",
   "package": "dwave-samplers",
   "version": "1.0.0",
-  "title": "مكتبة dwave_samplers — مكتبة dwave للغة APL للغة APL",
+  "title": "مكتبة dwave_samplers للغة APL",
   "description": "مكتبة dwave للغة APL. كلمات عربية للغة APL تلف حزمة dwave.",
   "entry": "dwave_samplers_funcs.py",
   "license": "PSF-2.0",
